@@ -686,6 +686,62 @@
         }
     },
     {
+        "id": "la-generated-live_active_skill-card-00015-5-uniq-0120-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00015-5-uniq-0120-00.1-description",
+            "text": "[attribute=cute]キュートタイプ[/attribute]2人以上で発動\n31秒毎に高確率で10秒間スコアが110%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00015-5-uniq-0120-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00015-5-uniq-0120-00.2-description",
+            "text": "[attribute=cute]キュートタイプ[/attribute]2人以上で発動\n31秒毎に高確率で10秒間スコアが[highlight]130[/highlight]%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00028-5-uniq-0121-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00028-5-uniq-0121-00.1-description",
+            "text": "[attribute=cute]キュートタイプ[/attribute]2人以上で発動\n22秒毎に中確率で7秒間スコアが115%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00028-5-uniq-0121-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00028-5-uniq-0121-00.2-description",
+            "text": "[attribute=cute]キュートタイプ[/attribute]2人以上で発動\n22秒毎に中確率で7秒間スコアが[highlight]140[/highlight]%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-04003-5-uniq-0122-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-04003-5-uniq-0122-00.1-description",
+            "text": "29秒毎に高確率で10秒間スコアが50%UP\n40コンボ以上でスコアが100%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-04003-5-uniq-0122-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-04003-5-uniq-0122-00.2-description",
+            "text": "29秒毎に高確率で10秒間スコアが[highlight]60[/highlight]%UP\n40コンボ以上でスコアが[highlight]120[/highlight]%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-04013-5-uniq-0123-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-04013-5-uniq-0123-00.1-description",
+            "text": "21秒毎に高確率で7秒間スコアが50%UP\nライフ600以上でスコアが105%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-04013-5-uniq-0123-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-04013-5-uniq-0123-00.2-description",
+            "text": "21秒毎に高確率で7秒間スコアが[highlight]60[/highlight]%UP\nライフ600以上でスコアが[highlight]125[/highlight]%UP"
+        }
+    },
+    {
         "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",
         "data": {
             "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",

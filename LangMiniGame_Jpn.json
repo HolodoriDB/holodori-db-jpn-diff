@@ -140,6 +140,20 @@
         }
     },
     {
+        "id": "la-mini_game-shogi-description",
+        "data": {
+            "id": "la-mini_game-shogi-description",
+            "text": "水上の足場で相手を水に落とし合う戦略ゲーム"
+        }
+    },
+    {
+        "id": "la-mini_game-shogi-name",
+        "data": {
+            "id": "la-mini_game-shogi-name",
+            "text": "ぷかぷかファイト"
+        }
+    },
+    {
         "id": "la-mini_game-splash_ball-description",
         "data": {
             "id": "la-mini_game-splash_ball-description",

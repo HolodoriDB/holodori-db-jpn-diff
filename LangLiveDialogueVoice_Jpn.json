@@ -56,6 +56,13 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00015_00015-5-uniq-0120-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00015_00015-5-uniq-0120-00_myself",
+            "text": "【エリートサンタがやってきた！ みこ】SPスキル"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00016_00016-5-uniq-0076-00_myself",
         "data": {
             "id": "la-name_cv-live_dial_chr-00016_00016-5-uniq-0076-00_myself",
@@ -123,6 +130,13 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00028_00028-5-uniq-0070-00_myself",
             "text": "【のんびり姫のおねだりビーチ ルーナ】SPスキル"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00028_00028-5-uniq-0121-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00028_00028-5-uniq-0121-00_myself",
+            "text": "【輝きのプリンセスシンフォニー ルーナ】SPスキル"
         }
     },
     {
@@ -252,6 +266,13 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-04003_04003-5-uniq-0122-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04003_04003-5-uniq-0122-00_myself",
+            "text": "【Sweet Snow INAvitation 伊那尓栖】SPスキル"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-04007_04007-5-uniq-0106-00_myself",
         "data": {
             "id": "la-name_cv-live_dial_chr-04007_04007-5-uniq-0106-00_myself",
@@ -270,6 +291,13 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-04013_04013-5-uniq-0083-00_myself",
             "text": "【知を潤すナイトプール シオリ】SPスキル"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-04013_04013-5-uniq-0123-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04013_04013-5-uniq-0123-00_myself",
+            "text": "【キャンドルライトに誘われて シオリ】SPスキル"
         }
     },
     {
@@ -1071,6 +1099,48 @@
         }
     },
     {
+        "id": "la-name_live_dial_voice_card_00015-5-uniq-0120-00_00015-to-00028",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00015-5-uniq-0120-00_00015-to-00028",
+            "text": "【エリートサンタがやってきた！ みこ】みこ&ルーナ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00015-5-uniq-0120-00_00015-to-04003",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00015-5-uniq-0120-00_00015-to-04003",
+            "text": "【エリートサンタがやってきた！ みこ】みこ&伊那尓栖"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00015-5-uniq-0120-00_00015-to-04013",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00015-5-uniq-0120-00_00015-to-04013",
+            "text": "【エリートサンタがやってきた！ みこ】みこ&シオリ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00015-5-uniq-0120-00_00028-to-00015",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00015-5-uniq-0120-00_00028-to-00015",
+            "text": "【エリートサンタがやってきた！ みこ】ルーナ&みこ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00015-5-uniq-0120-00_04003-to-00015",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00015-5-uniq-0120-00_04003-to-00015",
+            "text": "【エリートサンタがやってきた！ みこ】伊那尓栖&みこ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00015-5-uniq-0120-00_04013-to-00015",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00015-5-uniq-0120-00_04013-to-00015",
+            "text": "【エリートサンタがやってきた！ みこ】シオリ&みこ"
+        }
+    },
+    {
         "id": "la-name_live_dial_voice_card_00016-5-uniq-0014-00_00016-to-00006",
         "data": {
             "id": "la-name_live_dial_voice_card_00016-5-uniq-0014-00_00016-to-00006",
@@ -1852,6 +1922,48 @@
         "data": {
             "id": "la-name_live_dial_voice_card_00028-5-uniq-0070-00_00034-to-00028",
             "text": "【のんびり姫のおねだりビーチ ルーナ】ポルカ&ルーナ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00028-5-uniq-0121-00_00015-to-00028",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00028-5-uniq-0121-00_00015-to-00028",
+            "text": "【輝きのプリンセスシンフォニー ルーナ】みこ&ルーナ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00028-5-uniq-0121-00_00028-to-00015",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00028-5-uniq-0121-00_00028-to-00015",
+            "text": "【輝きのプリンセスシンフォニー ルーナ】ルーナ&みこ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00028-5-uniq-0121-00_00028-to-04003",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00028-5-uniq-0121-00_00028-to-04003",
+            "text": "【輝きのプリンセスシンフォニー ルーナ】ルーナ&伊那尓栖"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00028-5-uniq-0121-00_00028-to-04013",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00028-5-uniq-0121-00_00028-to-04013",
+            "text": "【輝きのプリンセスシンフォニー ルーナ】ルーナ&シオリ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00028-5-uniq-0121-00_04003-to-00028",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00028-5-uniq-0121-00_04003-to-00028",
+            "text": "【輝きのプリンセスシンフォニー ルーナ】伊那尓栖&ルーナ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00028-5-uniq-0121-00_04013-to-00028",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00028-5-uniq-0121-00_04013-to-00028",
+            "text": "【輝きのプリンセスシンフォニー ルーナ】シオリ&ルーナ"
         }
     },
     {
@@ -3339,6 +3451,48 @@
         }
     },
     {
+        "id": "la-name_live_dial_voice_card_04003-5-uniq-0122-00_00015-to-04003",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04003-5-uniq-0122-00_00015-to-04003",
+            "text": "【Sweet Snow INAvitation 伊那尓栖】みこ&伊那尓栖"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04003-5-uniq-0122-00_00028-to-04003",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04003-5-uniq-0122-00_00028-to-04003",
+            "text": "【Sweet Snow INAvitation 伊那尓栖】ルーナ&伊那尓栖"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04003-5-uniq-0122-00_04003-to-00015",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04003-5-uniq-0122-00_04003-to-00015",
+            "text": "【Sweet Snow INAvitation 伊那尓栖】伊那尓栖&みこ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04003-5-uniq-0122-00_04003-to-00028",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04003-5-uniq-0122-00_04003-to-00028",
+            "text": "【Sweet Snow INAvitation 伊那尓栖】伊那尓栖&ルーナ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04003-5-uniq-0122-00_04003-to-04013",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04003-5-uniq-0122-00_04003-to-04013",
+            "text": "【Sweet Snow INAvitation 伊那尓栖】伊那尓栖&シオリ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04003-5-uniq-0122-00_04013-to-04003",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04003-5-uniq-0122-00_04013-to-04003",
+            "text": "【Sweet Snow INAvitation 伊那尓栖】シオリ&伊那尓栖"
+        }
+    },
+    {
         "id": "la-name_live_dial_voice_card_04007-5-uniq-0047-00_04007-to-04010",
         "data": {
             "id": "la-name_live_dial_voice_card_04007-5-uniq-0047-00_04007-to-04010",
@@ -3630,6 +3784,48 @@
         "data": {
             "id": "la-name_live_dial_voice_card_04013-5-uniq-0083-00_04015-to-04013",
             "text": "【知を潤すナイトプール シオリ】ネリッサ&シオリ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04013-5-uniq-0123-00_00015-to-04013",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04013-5-uniq-0123-00_00015-to-04013",
+            "text": "【キャンドルライトに誘われて シオリ】みこ&シオリ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04013-5-uniq-0123-00_00028-to-04013",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04013-5-uniq-0123-00_00028-to-04013",
+            "text": "【キャンドルライトに誘われて シオリ】ルーナ&シオリ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04013-5-uniq-0123-00_04003-to-04013",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04013-5-uniq-0123-00_04003-to-04013",
+            "text": "【キャンドルライトに誘われて シオリ】伊那尓栖&シオリ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04013-5-uniq-0123-00_04013-to-00015",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04013-5-uniq-0123-00_04013-to-00015",
+            "text": "【キャンドルライトに誘われて シオリ】シオリ&みこ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04013-5-uniq-0123-00_04013-to-00028",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04013-5-uniq-0123-00_04013-to-00028",
+            "text": "【キャンドルライトに誘われて シオリ】シオリ&ルーナ"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04013-5-uniq-0123-00_04013-to-04003",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04013-5-uniq-0123-00_04013-to-04003",
+            "text": "【キャンドルライトに誘われて シオリ】シオリ&伊那尓栖"
         }
     },
     {

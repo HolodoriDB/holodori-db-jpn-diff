@@ -378,6 +378,20 @@
         }
     },
     {
+        "id": "la-loading_display-tips-live_tower-001-text",
+        "data": {
+            "id": "la-loading_display-tips-live_tower-001-text",
+            "text": "ボーナスメンバーをうまく編成して目標スコアを目指そう！"
+        }
+    },
+    {
+        "id": "la-loading_display-tips-live_tower-001-title",
+        "data": {
+            "id": "la-loading_display-tips-live_tower-001-title",
+            "text": "チャレンジライブのヒント"
+        }
+    },
+    {
         "id": "la-loading_display-tips-mg-001-text",
         "data": {
             "id": "la-loading_display-tips-mg-001-text",

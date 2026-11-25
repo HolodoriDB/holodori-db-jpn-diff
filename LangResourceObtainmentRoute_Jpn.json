@@ -210,6 +210,13 @@
         }
     },
     {
+        "id": "la-resource_obtainment_route-item-event_badge-marathon_event-normal-010-chapter-01",
+        "data": {
+            "id": "la-resource_obtainment_route-item-event_badge-marathon_event-normal-010-chapter-01",
+            "text": "イベント"
+        }
+    },
+    {
         "id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-001-all",
         "data": {
             "id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-001-all",
@@ -371,6 +378,13 @@
         }
     },
     {
+        "id": "la-resource_obtainment_route-live_tower",
+        "data": {
+            "id": "la-resource_obtainment_route-live_tower",
+            "text": "チャレンジライブ"
+        }
+    },
+    {
         "id": "la-resource_obtainment_route-main_quest",
         "data": {
             "id": "la-resource_obtainment_route-main_quest",
@@ -431,6 +445,13 @@
         "data": {
             "id": "la-resource_obtainment_route-rope",
             "text": "ドタバタグラウンド\n（ホッピン・ロープ）"
+        }
+    },
+    {
+        "id": "la-resource_obtainment_route-shogi",
+        "data": {
+            "id": "la-resource_obtainment_route-shogi",
+            "text": "スプラッシュスタジアム\n（ぷかぷかファイト）"
         }
     },
     {
