@@ -1559,6 +1559,27 @@
         }
     },
     {
+        "id": "la-music_arranger-m0410",
+        "data": {
+            "id": "la-music_arranger-m0410",
+            "text": "Erikson Jayanto"
+        }
+    },
+    {
+        "id": "la-music_arranger-m0411",
+        "data": {
+            "id": "la-music_arranger-m0411",
+            "text": "ナユタン星人"
+        }
+    },
+    {
+        "id": "la-music_arranger-m0412",
+        "data": {
+            "id": "la-music_arranger-m0412",
+            "text": "ナナホシ管弦楽団"
+        }
+    },
+    {
         "id": "la-music_arranger-m0413",
         "data": {
             "id": "la-music_arranger-m0413",
@@ -1594,6 +1615,13 @@
         }
     },
     {
+        "id": "la-music_arranger-m0526",
+        "data": {
+            "id": "la-music_arranger-m0526",
+            "text": "石田秀登"
+        }
+    },
+    {
         "id": "la-music_arranger-m0527",
         "data": {
             "id": "la-music_arranger-m0527",
@@ -1605,6 +1633,13 @@
         "data": {
             "id": "la-music_arranger-m0528",
             "text": "PABLO"
+        }
+    },
+    {
+        "id": "la-music_arranger-m0530",
+        "data": {
+            "id": "la-music_arranger-m0530",
+            "text": "ナナホシ管弦楽団"
         }
     },
     {
@@ -1640,6 +1675,13 @@
         "data": {
             "id": "la-music_arranger-m0552",
             "text": "めろくる"
+        }
+    },
+    {
+        "id": "la-music_arranger-m0726",
+        "data": {
+            "id": "la-music_arranger-m0726",
+            "text": "TeddyLoid,MATZ"
         }
     },
     {
@@ -3209,6 +3251,27 @@
         }
     },
     {
+        "id": "la-music_arranger_ruby-m0410",
+        "data": {
+            "id": "la-music_arranger_ruby-m0410",
+            "text": "えりくそんじゃやんと"
+        }
+    },
+    {
+        "id": "la-music_arranger_ruby-m0411",
+        "data": {
+            "id": "la-music_arranger_ruby-m0411",
+            "text": "なゆたんせいじん"
+        }
+    },
+    {
+        "id": "la-music_arranger_ruby-m0412",
+        "data": {
+            "id": "la-music_arranger_ruby-m0412",
+            "text": "ななほしかんげんがくだん"
+        }
+    },
+    {
         "id": "la-music_arranger_ruby-m0413",
         "data": {
             "id": "la-music_arranger_ruby-m0413",
@@ -3244,6 +3307,13 @@
         }
     },
     {
+        "id": "la-music_arranger_ruby-m0526",
+        "data": {
+            "id": "la-music_arranger_ruby-m0526",
+            "text": "いしだひでと"
+        }
+    },
+    {
         "id": "la-music_arranger_ruby-m0527",
         "data": {
             "id": "la-music_arranger_ruby-m0527",
@@ -3255,6 +3325,13 @@
         "data": {
             "id": "la-music_arranger_ruby-m0528",
             "text": "ぱぶろ"
+        }
+    },
+    {
+        "id": "la-music_arranger_ruby-m0530",
+        "data": {
+            "id": "la-music_arranger_ruby-m0530",
+            "text": "ななほしかんげんがくだん"
         }
     },
     {
@@ -3290,6 +3367,13 @@
         "data": {
             "id": "la-music_arranger_ruby-m0552",
             "text": "めろくる"
+        }
+    },
+    {
+        "id": "la-music_arranger_ruby-m0726",
+        "data": {
+            "id": "la-music_arranger_ruby-m0726",
+            "text": "てでぃろいどまっつ"
         }
     },
     {
@@ -4924,6 +5008,27 @@
         }
     },
     {
+        "id": "la-music_composer-m0410",
+        "data": {
+            "id": "la-music_composer-m0410",
+            "text": "Kobo Kanaeru"
+        }
+    },
+    {
+        "id": "la-music_composer-m0411",
+        "data": {
+            "id": "la-music_composer-m0411",
+            "text": "ナユタン星人"
+        }
+    },
+    {
+        "id": "la-music_composer-m0412",
+        "data": {
+            "id": "la-music_composer-m0412",
+            "text": "岩見 陸"
+        }
+    },
+    {
         "id": "la-music_composer-m0413",
         "data": {
             "id": "la-music_composer-m0413",
@@ -4959,6 +5064,13 @@
         }
     },
     {
+        "id": "la-music_composer-m0526",
+        "data": {
+            "id": "la-music_composer-m0526",
+            "text": "石田秀登"
+        }
+    },
+    {
         "id": "la-music_composer-m0527",
         "data": {
             "id": "la-music_composer-m0527",
@@ -4970,6 +5082,13 @@
         "data": {
             "id": "la-music_composer-m0528",
             "text": "PABLO"
+        }
+    },
+    {
+        "id": "la-music_composer-m0530",
+        "data": {
+            "id": "la-music_composer-m0530",
+            "text": "岩見 陸"
         }
     },
     {
@@ -5005,6 +5124,13 @@
         "data": {
             "id": "la-music_composer-m0552",
             "text": "めろくる"
+        }
+    },
+    {
+        "id": "la-music_composer-m0726",
+        "data": {
+            "id": "la-music_composer-m0726",
+            "text": "TeddyLoid,MATZ"
         }
     },
     {
@@ -6639,6 +6765,27 @@
         }
     },
     {
+        "id": "la-music_composer_ruby-m0410",
+        "data": {
+            "id": "la-music_composer_ruby-m0410",
+            "text": "こぼかなえる"
+        }
+    },
+    {
+        "id": "la-music_composer_ruby-m0411",
+        "data": {
+            "id": "la-music_composer_ruby-m0411",
+            "text": "なゆたんせいじん"
+        }
+    },
+    {
+        "id": "la-music_composer_ruby-m0412",
+        "data": {
+            "id": "la-music_composer_ruby-m0412",
+            "text": "いわみたかし"
+        }
+    },
+    {
         "id": "la-music_composer_ruby-m0413",
         "data": {
             "id": "la-music_composer_ruby-m0413",
@@ -6674,6 +6821,13 @@
         }
     },
     {
+        "id": "la-music_composer_ruby-m0526",
+        "data": {
+            "id": "la-music_composer_ruby-m0526",
+            "text": "いしだひでと"
+        }
+    },
+    {
         "id": "la-music_composer_ruby-m0527",
         "data": {
             "id": "la-music_composer_ruby-m0527",
@@ -6685,6 +6839,13 @@
         "data": {
             "id": "la-music_composer_ruby-m0528",
             "text": "ぱぶろ"
+        }
+    },
+    {
+        "id": "la-music_composer_ruby-m0530",
+        "data": {
+            "id": "la-music_composer_ruby-m0530",
+            "text": "いわみたかし"
         }
     },
     {
@@ -6720,6 +6881,13 @@
         "data": {
             "id": "la-music_composer_ruby-m0552",
             "text": "めろくる"
+        }
+    },
+    {
+        "id": "la-music_composer_ruby-m0726",
+        "data": {
+            "id": "la-music_composer_ruby-m0726",
+            "text": "てでぃろいどまっつ"
         }
     },
     {
@@ -8753,6 +8921,27 @@
         }
     },
     {
+        "id": "la-music_lyricist-m0410",
+        "data": {
+            "id": "la-music_lyricist-m0410",
+            "text": "Kobo Kanaeru"
+        }
+    },
+    {
+        "id": "la-music_lyricist-m0411",
+        "data": {
+            "id": "la-music_lyricist-m0411",
+            "text": "ナユタン星人"
+        }
+    },
+    {
+        "id": "la-music_lyricist-m0412",
+        "data": {
+            "id": "la-music_lyricist-m0412",
+            "text": "ナナホシ管弦楽団"
+        }
+    },
+    {
         "id": "la-music_lyricist-m0413",
         "data": {
             "id": "la-music_lyricist-m0413",
@@ -8788,6 +8977,13 @@
         }
     },
     {
+        "id": "la-music_lyricist-m0526",
+        "data": {
+            "id": "la-music_lyricist-m0526",
+            "text": "石田秀登"
+        }
+    },
+    {
         "id": "la-music_lyricist-m0527",
         "data": {
             "id": "la-music_lyricist-m0527",
@@ -8799,6 +8995,13 @@
         "data": {
             "id": "la-music_lyricist-m0528",
             "text": "Karen Yamaguchi"
+        }
+    },
+    {
+        "id": "la-music_lyricist-m0530",
+        "data": {
+            "id": "la-music_lyricist-m0530",
+            "text": "ナナホシ管弦楽団"
         }
     },
     {
@@ -8834,6 +9037,13 @@
         "data": {
             "id": "la-music_lyricist-m0552",
             "text": "めろくる"
+        }
+    },
+    {
+        "id": "la-music_lyricist-m0726",
+        "data": {
+            "id": "la-music_lyricist-m0726",
+            "text": "TeddyLoid,Hakos Baelz"
         }
     },
     {
@@ -10468,6 +10678,27 @@
         }
     },
     {
+        "id": "la-music_lyricist_ruby-m0410",
+        "data": {
+            "id": "la-music_lyricist_ruby-m0410",
+            "text": "こぼかなえる"
+        }
+    },
+    {
+        "id": "la-music_lyricist_ruby-m0411",
+        "data": {
+            "id": "la-music_lyricist_ruby-m0411",
+            "text": "なゆたんせいじん"
+        }
+    },
+    {
+        "id": "la-music_lyricist_ruby-m0412",
+        "data": {
+            "id": "la-music_lyricist_ruby-m0412",
+            "text": "ななほしかんげんがくだん"
+        }
+    },
+    {
         "id": "la-music_lyricist_ruby-m0413",
         "data": {
             "id": "la-music_lyricist_ruby-m0413",
@@ -10503,6 +10734,13 @@
         }
     },
     {
+        "id": "la-music_lyricist_ruby-m0526",
+        "data": {
+            "id": "la-music_lyricist_ruby-m0526",
+            "text": "いしだひでと"
+        }
+    },
+    {
         "id": "la-music_lyricist_ruby-m0527",
         "data": {
             "id": "la-music_lyricist_ruby-m0527",
@@ -10514,6 +10752,13 @@
         "data": {
             "id": "la-music_lyricist_ruby-m0528",
             "text": "かれんやまぐち"
+        }
+    },
+    {
+        "id": "la-music_lyricist_ruby-m0530",
+        "data": {
+            "id": "la-music_lyricist_ruby-m0530",
+            "text": "ななほしかんげんがくだん"
         }
     },
     {
@@ -10549,6 +10794,13 @@
         "data": {
             "id": "la-music_lyricist_ruby-m0552",
             "text": "めろくる"
+        }
+    },
+    {
+        "id": "la-music_lyricist_ruby-m0726",
+        "data": {
+            "id": "la-music_lyricist_ruby-m0726",
+            "text": "てでぃろいどはこすべーるず"
         }
     },
     {
@@ -12183,6 +12435,27 @@
         }
     },
     {
+        "id": "la-music_title-m0410",
+        "data": {
+            "id": "la-music_title-m0410",
+            "text": "Oh! Asmara"
+        }
+    },
+    {
+        "id": "la-music_title-m0411",
+        "data": {
+            "id": "la-music_title-m0411",
+            "text": "かわ世"
+        }
+    },
+    {
+        "id": "la-music_title-m0412",
+        "data": {
+            "id": "la-music_title-m0412",
+            "text": "Holy Hurry Merry Go Round!!"
+        }
+    },
+    {
         "id": "la-music_title-m0413",
         "data": {
             "id": "la-music_title-m0413",
@@ -12218,6 +12491,13 @@
         }
     },
     {
+        "id": "la-music_title-m0526",
+        "data": {
+            "id": "la-music_title-m0526",
+            "text": "無敵☆本気だサバイバー！"
+        }
+    },
+    {
         "id": "la-music_title-m0527",
         "data": {
             "id": "la-music_title-m0527",
@@ -12229,6 +12509,13 @@
         "data": {
             "id": "la-music_title-m0528",
             "text": "Multiverse"
+        }
+    },
+    {
+        "id": "la-music_title-m0530",
+        "data": {
+            "id": "la-music_title-m0530",
+            "text": "乙女よ求めよQ.E.D. (2025 ver.)"
         }
     },
     {
@@ -12264,6 +12551,13 @@
         "data": {
             "id": "la-music_title-m0552",
             "text": "LOVE MISSION♡"
+        }
+    },
+    {
+        "id": "la-music_title-m0726",
+        "data": {
+            "id": "la-music_title-m0726",
+            "text": "HEADSHOT"
         }
     },
     {
@@ -13898,6 +14192,27 @@
         }
     },
     {
+        "id": "la-music_title_ruby-m0410",
+        "data": {
+            "id": "la-music_title_ruby-m0410",
+            "text": "おぉあすまら"
+        }
+    },
+    {
+        "id": "la-music_title_ruby-m0411",
+        "data": {
+            "id": "la-music_title_ruby-m0411",
+            "text": "かわよ"
+        }
+    },
+    {
+        "id": "la-music_title_ruby-m0412",
+        "data": {
+            "id": "la-music_title_ruby-m0412",
+            "text": "ほーりーはりーめりーごーらうんど"
+        }
+    },
+    {
         "id": "la-music_title_ruby-m0413",
         "data": {
             "id": "la-music_title_ruby-m0413",
@@ -13933,6 +14248,13 @@
         }
     },
     {
+        "id": "la-music_title_ruby-m0526",
+        "data": {
+            "id": "la-music_title_ruby-m0526",
+            "text": "むてきほんきださばいばー"
+        }
+    },
+    {
         "id": "la-music_title_ruby-m0527",
         "data": {
             "id": "la-music_title_ruby-m0527",
@@ -13944,6 +14266,13 @@
         "data": {
             "id": "la-music_title_ruby-m0528",
             "text": "まるちばーす"
+        }
+    },
+    {
+        "id": "la-music_title_ruby-m0530",
+        "data": {
+            "id": "la-music_title_ruby-m0530",
+            "text": "おとめよもとめよきゅーいーでぃー"
         }
     },
     {
@@ -13979,6 +14308,13 @@
         "data": {
             "id": "la-music_title_ruby-m0552",
             "text": "らぶみっしょん"
+        }
+    },
+    {
+        "id": "la-music_title_ruby-m0726",
+        "data": {
+            "id": "la-music_title_ruby-m0726",
+            "text": "へっどしょっと"
         }
     },
     {
@@ -15613,6 +15949,27 @@
         }
     },
     {
+        "id": "la-singer_name-m0410",
+        "data": {
+            "id": "la-singer_name-m0410",
+            "text": "Kobo Kanaeru"
+        }
+    },
+    {
+        "id": "la-singer_name-m0411",
+        "data": {
+            "id": "la-singer_name-m0411",
+            "text": "百鬼あやめ"
+        }
+    },
+    {
+        "id": "la-singer_name-m0412",
+        "data": {
+            "id": "la-singer_name-m0412",
+            "text": "雪花ラミィ, 博衣こより"
+        }
+    },
+    {
         "id": "la-singer_name-m0413",
         "data": {
             "id": "la-singer_name-m0413",
@@ -15648,6 +16005,13 @@
         }
     },
     {
+        "id": "la-singer_name-m0526",
+        "data": {
+            "id": "la-singer_name-m0526",
+            "text": "雪花ラミィ"
+        }
+    },
+    {
         "id": "la-singer_name-m0527",
         "data": {
             "id": "la-singer_name-m0527",
@@ -15659,6 +16023,13 @@
         "data": {
             "id": "la-singer_name-m0528",
             "text": "Moona Hoshinova"
+        }
+    },
+    {
+        "id": "la-singer_name-m0530",
+        "data": {
+            "id": "la-singer_name-m0530",
+            "text": "博衣こより"
         }
     },
     {
@@ -15694,6 +16065,13 @@
         "data": {
             "id": "la-singer_name-m0552",
             "text": "Vestia Zeta    "
+        }
+    },
+    {
+        "id": "la-singer_name-m0726",
+        "data": {
+            "id": "la-singer_name-m0726",
+            "text": "Hakos Baelz"
         }
     },
     {
@@ -17328,6 +17706,27 @@
         }
     },
     {
+        "id": "la-singer_name_ruby-m0410",
+        "data": {
+            "id": "la-singer_name_ruby-m0410",
+            "text": "こぼかなえる"
+        }
+    },
+    {
+        "id": "la-singer_name_ruby-m0411",
+        "data": {
+            "id": "la-singer_name_ruby-m0411",
+            "text": "なきりあやめ"
+        }
+    },
+    {
+        "id": "la-singer_name_ruby-m0412",
+        "data": {
+            "id": "la-singer_name_ruby-m0412",
+            "text": "ゆきはならみぃはくいこより"
+        }
+    },
+    {
         "id": "la-singer_name_ruby-m0413",
         "data": {
             "id": "la-singer_name_ruby-m0413",
@@ -17363,6 +17762,13 @@
         }
     },
     {
+        "id": "la-singer_name_ruby-m0526",
+        "data": {
+            "id": "la-singer_name_ruby-m0526",
+            "text": "ゆきはならみぃ"
+        }
+    },
+    {
         "id": "la-singer_name_ruby-m0527",
         "data": {
             "id": "la-singer_name_ruby-m0527",
@@ -17374,6 +17780,13 @@
         "data": {
             "id": "la-singer_name_ruby-m0528",
             "text": "むーなほしのゔぁ"
+        }
+    },
+    {
+        "id": "la-singer_name_ruby-m0530",
+        "data": {
+            "id": "la-singer_name_ruby-m0530",
+            "text": "はくいこより"
         }
     },
     {
@@ -17409,6 +17822,13 @@
         "data": {
             "id": "la-singer_name_ruby-m0552",
             "text": "べすてぃあぜーた"
+        }
+    },
+    {
+        "id": "la-singer_name_ruby-m0726",
+        "data": {
+            "id": "la-singer_name_ruby-m0726",
+            "text": "はこすべーるず"
         }
     },
     {

@@ -714,6 +714,34 @@
         }
     },
     {
+        "id": "la-generated-live_passive_skill-card-00030-5-uniq-0125-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00030-5-uniq-0125-00.1-description",
+            "text": "リーダーが5期生で自身の全パラメータが26%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00030-5-uniq-0125-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00030-5-uniq-0125-00.2-description",
+            "text": "リーダーが5期生で自身の全パラメータが[highlight]35[/highlight]%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00037-5-uniq-0124-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00037-5-uniq-0124-00.1-description",
+            "text": "リーダーがholoXで自身のスコアサポート効果19%"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00037-5-uniq-0124-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00037-5-uniq-0124-00.2-description",
+            "text": "リーダーがholoXで自身のスコアサポート効果[highlight]25[/highlight]%"
+        }
+    },
+    {
         "id": "la-generated-live_passive_skill-card-00002-3-nrml-0001-00.1-description",
         "data": {
             "id": "la-generated-live_passive_skill-card-00002-3-nrml-0001-00.1-description",

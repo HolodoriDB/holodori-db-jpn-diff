@@ -742,6 +742,34 @@
         }
     },
     {
+        "id": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.1-description",
+            "text": "32秒毎に高確率で11秒間スコアが50%UP\n5期生が2人以上でスコアが105%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.2-description",
+            "text": "32秒毎に高確率で11秒間スコアが[highlight]65[/highlight]%UP\n5期生が2人以上でスコアが[highlight]125[/highlight]%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.1-description",
+            "text": "28秒毎に高確率で9秒間スコアが95%UP\nholoXが2人以上でスコアサポート効果10%"
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.2-description",
+            "text": "28秒毎に高確率で9秒間スコアが[highlight]110[/highlight]%UP\nholoXが2人以上でスコアサポート効果[highlight]15[/highlight]%"
+        }
+    },
+    {
         "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",
         "data": {
             "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",
