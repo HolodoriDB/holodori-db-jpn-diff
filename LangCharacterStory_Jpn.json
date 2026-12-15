@@ -84,6 +84,13 @@
         }
     },
     {
+        "id": "la-character_story-chr-00012-002",
+        "data": {
+            "id": "la-character_story-chr-00012-002",
+            "text": "照らす☆クリしゅばスホリデー"
+        }
+    },
+    {
         "id": "la-character_story-chr-00013-001",
         "data": {
             "id": "la-character_story-chr-00013-001",
@@ -235,6 +242,13 @@
         "data": {
             "id": "la-character_story-chr-00034-001",
             "text": "全身全霊エンターテイナー！！"
+        }
+    },
+    {
+        "id": "la-character_story-chr-00034-002",
+        "data": {
+            "id": "la-character_story-chr-00034-002",
+            "text": "気にしいフェネック、街ぶらへ参る"
         }
     },
     {
@@ -427,6 +441,13 @@
         }
     },
     {
+        "id": "la-character_story-chr-04012-002",
+        "data": {
+            "id": "la-character_story-chr-04012-002",
+            "text": "張り切りラットのフィーバーナイト"
+        }
+    },
+    {
         "id": "la-character_story-chr-04013-001",
         "data": {
             "id": "la-character_story-chr-04013-001",
@@ -487,6 +508,13 @@
         "data": {
             "id": "la-character_story-chr-06003-001",
             "text": "ジーニアス！女社長の限界飯☆"
+        }
+    },
+    {
+        "id": "la-character_story-chr-06003-002",
+        "data": {
+            "id": "la-character_story-chr-06003-002",
+            "text": "ポジティブガールと煌めきの道"
         }
     },
     {

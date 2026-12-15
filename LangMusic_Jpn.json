@@ -1587,6 +1587,34 @@
         }
     },
     {
+        "id": "la-music_arranger-m0415",
+        "data": {
+            "id": "la-music_arranger-m0415",
+            "text": "Yusuke Koshiro"
+        }
+    },
+    {
+        "id": "la-music_arranger-m0416",
+        "data": {
+            "id": "la-music_arranger-m0416",
+            "text": "水野谷怜"
+        }
+    },
+    {
+        "id": "la-music_arranger-m0417",
+        "data": {
+            "id": "la-music_arranger-m0417",
+            "text": "吉村隆行"
+        }
+    },
+    {
+        "id": "la-music_arranger-m0418",
+        "data": {
+            "id": "la-music_arranger-m0418",
+            "text": "傳田有矢（EverNest）"
+        }
+    },
+    {
         "id": "la-music_arranger-m0459",
         "data": {
             "id": "la-music_arranger-m0459",
@@ -3276,6 +3304,34 @@
         "data": {
             "id": "la-music_arranger_ruby-m0413",
             "text": "なゆたんせいじん"
+        }
+    },
+    {
+        "id": "la-music_arranger_ruby-m0415",
+        "data": {
+            "id": "la-music_arranger_ruby-m0415",
+            "text": "こしろゆうすけ"
+        }
+    },
+    {
+        "id": "la-music_arranger_ruby-m0416",
+        "data": {
+            "id": "la-music_arranger_ruby-m0416",
+            "text": "みずのやれん"
+        }
+    },
+    {
+        "id": "la-music_arranger_ruby-m0417",
+        "data": {
+            "id": "la-music_arranger_ruby-m0417",
+            "text": "よしむらたかゆき"
+        }
+    },
+    {
+        "id": "la-music_arranger_ruby-m0418",
+        "data": {
+            "id": "la-music_arranger_ruby-m0418",
+            "text": "でんだゆうや"
         }
     },
     {
@@ -5036,6 +5092,34 @@
         }
     },
     {
+        "id": "la-music_composer-m0415",
+        "data": {
+            "id": "la-music_composer-m0415",
+            "text": "Yusuke Koshiro"
+        }
+    },
+    {
+        "id": "la-music_composer-m0416",
+        "data": {
+            "id": "la-music_composer-m0416",
+            "text": "本多友紀（EverNest）"
+        }
+    },
+    {
+        "id": "la-music_composer-m0417",
+        "data": {
+            "id": "la-music_composer-m0417",
+            "text": "馬場龍樹、吉村隆行"
+        }
+    },
+    {
+        "id": "la-music_composer-m0418",
+        "data": {
+            "id": "la-music_composer-m0418",
+            "text": "本多友紀（EverNest）"
+        }
+    },
+    {
         "id": "la-music_composer-m0459",
         "data": {
             "id": "la-music_composer-m0459",
@@ -6790,6 +6874,34 @@
         "data": {
             "id": "la-music_composer_ruby-m0413",
             "text": "なゆたんせいじん"
+        }
+    },
+    {
+        "id": "la-music_composer_ruby-m0415",
+        "data": {
+            "id": "la-music_composer_ruby-m0415",
+            "text": "こしろゆうすけ"
+        }
+    },
+    {
+        "id": "la-music_composer_ruby-m0416",
+        "data": {
+            "id": "la-music_composer_ruby-m0416",
+            "text": "ほんだゆうき"
+        }
+    },
+    {
+        "id": "la-music_composer_ruby-m0417",
+        "data": {
+            "id": "la-music_composer_ruby-m0417",
+            "text": "ばばりゅうきよしむらたかゆき"
+        }
+    },
+    {
+        "id": "la-music_composer_ruby-m0418",
+        "data": {
+            "id": "la-music_composer_ruby-m0418",
+            "text": "ほんだゆうき"
         }
     },
     {
@@ -8949,6 +9061,34 @@
         }
     },
     {
+        "id": "la-music_lyricist-m0415",
+        "data": {
+            "id": "la-music_lyricist-m0415",
+            "text": "Rei Kiseki"
+        }
+    },
+    {
+        "id": "la-music_lyricist-m0416",
+        "data": {
+            "id": "la-music_lyricist-m0416",
+            "text": "本多友紀（EverNest）"
+        }
+    },
+    {
+        "id": "la-music_lyricist-m0417",
+        "data": {
+            "id": "la-music_lyricist-m0417",
+            "text": "馬場龍樹"
+        }
+    },
+    {
+        "id": "la-music_lyricist-m0418",
+        "data": {
+            "id": "la-music_lyricist-m0418",
+            "text": "Hakos Baelz"
+        }
+    },
+    {
         "id": "la-music_lyricist-m0459",
         "data": {
             "id": "la-music_lyricist-m0459",
@@ -10703,6 +10843,34 @@
         "data": {
             "id": "la-music_lyricist_ruby-m0413",
             "text": "なゆたんせいじん"
+        }
+    },
+    {
+        "id": "la-music_lyricist_ruby-m0415",
+        "data": {
+            "id": "la-music_lyricist_ruby-m0415",
+            "text": "きせきれい"
+        }
+    },
+    {
+        "id": "la-music_lyricist_ruby-m0416",
+        "data": {
+            "id": "la-music_lyricist_ruby-m0416",
+            "text": "ほんだゆうき"
+        }
+    },
+    {
+        "id": "la-music_lyricist_ruby-m0417",
+        "data": {
+            "id": "la-music_lyricist_ruby-m0417",
+            "text": "ばばりゅうき"
+        }
+    },
+    {
+        "id": "la-music_lyricist_ruby-m0418",
+        "data": {
+            "id": "la-music_lyricist_ruby-m0418",
+            "text": "はこすべーるず"
         }
     },
     {
@@ -12463,6 +12631,34 @@
         }
     },
     {
+        "id": "la-music_title-m0415",
+        "data": {
+            "id": "la-music_title-m0415",
+            "text": "Bloomin'"
+        }
+    },
+    {
+        "id": "la-music_title-m0416",
+        "data": {
+            "id": "la-music_title-m0416",
+            "text": "ウィンターマジック"
+        }
+    },
+    {
+        "id": "la-music_title-m0417",
+        "data": {
+            "id": "la-music_title-m0417",
+            "text": "Bloom Again"
+        }
+    },
+    {
+        "id": "la-music_title-m0418",
+        "data": {
+            "id": "la-music_title-m0418",
+            "text": "NEVERLAND"
+        }
+    },
+    {
         "id": "la-music_title-m0459",
         "data": {
             "id": "la-music_title-m0459",
@@ -14217,6 +14413,34 @@
         "data": {
             "id": "la-music_title_ruby-m0413",
             "text": "ばくらぶけみすとりー"
+        }
+    },
+    {
+        "id": "la-music_title_ruby-m0415",
+        "data": {
+            "id": "la-music_title_ruby-m0415",
+            "text": "ぶるーみん"
+        }
+    },
+    {
+        "id": "la-music_title_ruby-m0416",
+        "data": {
+            "id": "la-music_title_ruby-m0416",
+            "text": "うぃんたーまじっく"
+        }
+    },
+    {
+        "id": "la-music_title_ruby-m0417",
+        "data": {
+            "id": "la-music_title_ruby-m0417",
+            "text": "ぶるーむあげいん"
+        }
+    },
+    {
+        "id": "la-music_title_ruby-m0418",
+        "data": {
+            "id": "la-music_title_ruby-m0418",
+            "text": "ねばーらんど"
         }
     },
     {
@@ -15977,6 +16201,34 @@
         }
     },
     {
+        "id": "la-singer_name-m0415",
+        "data": {
+            "id": "la-singer_name-m0415",
+            "text": "大空スバル"
+        }
+    },
+    {
+        "id": "la-singer_name-m0416",
+        "data": {
+            "id": "la-singer_name-m0416",
+            "text": "尾丸ポルカ"
+        }
+    },
+    {
+        "id": "la-singer_name-m0417",
+        "data": {
+            "id": "la-singer_name-m0417",
+            "text": "一条莉々華"
+        }
+    },
+    {
+        "id": "la-singer_name-m0418",
+        "data": {
+            "id": "la-singer_name-m0418",
+            "text": "Hakos Baelz"
+        }
+    },
+    {
         "id": "la-singer_name-m0459",
         "data": {
             "id": "la-singer_name-m0459",
@@ -17731,6 +17983,34 @@
         "data": {
             "id": "la-singer_name_ruby-m0413",
             "text": "はくいこより"
+        }
+    },
+    {
+        "id": "la-singer_name_ruby-m0415",
+        "data": {
+            "id": "la-singer_name_ruby-m0415",
+            "text": "おおぞらすばる"
+        }
+    },
+    {
+        "id": "la-singer_name_ruby-m0416",
+        "data": {
+            "id": "la-singer_name_ruby-m0416",
+            "text": "おまるぽるか"
+        }
+    },
+    {
+        "id": "la-singer_name_ruby-m0417",
+        "data": {
+            "id": "la-singer_name_ruby-m0417",
+            "text": "いちじょうりりか"
+        }
+    },
+    {
+        "id": "la-singer_name_ruby-m0418",
+        "data": {
+            "id": "la-singer_name_ruby-m0418",
+            "text": "はこすべーるず"
         }
     },
     {

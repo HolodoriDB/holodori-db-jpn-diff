@@ -742,6 +742,62 @@
         }
     },
     {
+        "id": "la-generated-live_passive_skill-card-00012-5-uniq-0126-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00012-5-uniq-0126-00.1-description",
+            "text": "[attribute=happy]ハッピータイプ[/attribute]3人以上で自身のスコアサポート効果18%"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00012-5-uniq-0126-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00012-5-uniq-0126-00.2-description",
+            "text": "[attribute=happy]ハッピータイプ[/attribute]3人以上で自身のスコアサポート効果[highlight]24[/highlight]%"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00034-5-uniq-0127-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00034-5-uniq-0127-00.1-description",
+            "text": "リーダーが5期生で5期生2人のパフォーマンスが38%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00034-5-uniq-0127-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00034-5-uniq-0127-00.2-description",
+            "text": "リーダーが5期生で5期生2人のパフォーマンスが[highlight]50[/highlight]%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-04012-5-uniq-0129-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-04012-5-uniq-0129-00.1-description",
+            "text": "[attribute=cute]キュートタイプ[/attribute]3人以上で[attribute=cute]キュートタイプ[/attribute]2人のテクニックが34%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-04012-5-uniq-0129-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-04012-5-uniq-0129-00.2-description",
+            "text": "[attribute=cute]キュートタイプ[/attribute]3人以上で[attribute=cute]キュートタイプ[/attribute]2人のテクニックが[highlight]45[/highlight]%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-06003-5-uniq-0128-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-06003-5-uniq-0128-00.1-description",
+            "text": "[attribute=pure]ピュアタイプ[/attribute]3人以上で[attribute=pure]ピュアタイプ[/attribute]2人のスキル発動率が14%UP\n[attribute=pure]ピュアタイプ[/attribute]3人以上で[attribute=pure]ピュアタイプ[/attribute]2人のセンスが13%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-06003-5-uniq-0128-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-06003-5-uniq-0128-00.2-description",
+            "text": "[attribute=pure]ピュアタイプ[/attribute]3人以上で[attribute=pure]ピュアタイプ[/attribute]2人のスキル発動率が[highlight]19[/highlight]%UP\n[attribute=pure]ピュアタイプ[/attribute]3人以上で[attribute=pure]ピュアタイプ[/attribute]2人のセンスが[highlight]17[/highlight]%UP"
+        }
+    },
+    {
         "id": "la-generated-live_passive_skill-card-00002-3-nrml-0001-00.1-description",
         "data": {
             "id": "la-generated-live_passive_skill-card-00002-3-nrml-0001-00.1-description",
