@@ -798,6 +798,48 @@
         }
     },
     {
+        "id": "la-generated-live_passive_skill-card-00001-5-uniq-0101-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00001-5-uniq-0101-00.1-description",
+            "text": "[attribute=happy]ハッピータイプ[/attribute]2人以上で[attribute=happy]ハッピータイプ[/attribute]2人のテクニックが32%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00001-5-uniq-0101-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00001-5-uniq-0101-00.2-description",
+            "text": "[attribute=happy]ハッピータイプ[/attribute]2人以上で[attribute=happy]ハッピータイプ[/attribute]2人のテクニックが[highlight]43[/highlight]%UP"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00013-5-uniq-0102-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00013-5-uniq-0102-00.1-description",
+            "text": "[attribute=cute]キュートタイプ[/attribute]2人のスコアサポート効果8%"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00013-5-uniq-0102-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00013-5-uniq-0102-00.2-description",
+            "text": "[attribute=cute]キュートタイプ[/attribute]2人のスコアサポート効果[highlight]11[/highlight]%"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00039-5-uniq-0103-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00039-5-uniq-0103-00.1-description",
+            "text": "[attribute=pure]ピュアタイプ[/attribute]2人のスコアサポート効果8%"
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00039-5-uniq-0103-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00039-5-uniq-0103-00.2-description",
+            "text": "[attribute=pure]ピュアタイプ[/attribute]2人のスコアサポート効果[highlight]11[/highlight]%"
+        }
+    },
+    {
         "id": "la-generated-live_passive_skill-card-00002-3-nrml-0001-00.1-description",
         "data": {
             "id": "la-generated-live_passive_skill-card-00002-3-nrml-0001-00.1-description",
